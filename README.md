@@ -7,7 +7,7 @@
 
 > **直接下载编译好的 APK**：[Releases 最新版本](https://github.com/qxzs2021/DmPurify/releases/latest)（v2.9.9 · 80KB）
 
-本仓库开源的是**可复用的 LSPosed 模块工程架构**；针对特定宿主版本的具体 Hook 目标（类名、方法签名）仅作示例，随上游更新随时可能失效。架构设计详见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
+本仓库开源的是**可复用的 LSPosed 模块工程架构**；针对特定宿主版本的具体 Hook 目标（类名、方法签名）仅作示例，随上游更新随时可能失效。架构设计详见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)，版本变化见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 功能
 
