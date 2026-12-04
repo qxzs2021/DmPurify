@@ -1,0 +1,17 @@
+# 构建产物
+out/
+build/
+*.apk
+*.dex
+*.class
+
+# 本地签名密钥（构建时自动生成）
+*.keystore
+*.jks
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
